@@ -1,0 +1,8 @@
+Flask
+requests
+pandas
+numpy
+matplotlib
+openai
+playwright
+python-dotenv
